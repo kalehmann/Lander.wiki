@@ -1,0 +1,2 @@
+For building an executable version of this game for windows, you need to install Python2.7 and PyGame on your PC.
+After that, just clone into this repo and launch the file *setup.bat* in the directory *src*. Now there will be a new folder with the executable version of this game.
